@@ -1,0 +1,51 @@
+# Arduino build files
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.dmp
+*.out
+*.a
+*.o
+*.d
+*.gcda
+*.gcno
+*.gcov
+
+# Arduino IDE files
+*.ino.*.bin
+*.ino.*.elf
+*.ino.*.hex
+*.ino.*.map
+*.ino.*.eep
+*.ino.*.dmp
+*.ino.*.out
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+
+# ROS 2 log files (if you run ROS 2 locally)
+log/
+
+# Arduino libraries (if you add them locally)
+libraries/
+
+# Misc
+*.log
+*.bak
+*.swp
+*.swo
+*.tmp
+
+# Ignore build output folders
+build/
+.arduino*
